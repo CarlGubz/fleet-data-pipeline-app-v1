@@ -1,0 +1,17 @@
+# secrets
+.env
+.env.*
+!.env*.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# runtime data
+backend/data/
+
+# frontend
+node_modules/
+frontend/dist/

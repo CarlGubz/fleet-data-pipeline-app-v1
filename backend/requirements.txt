@@ -1,0 +1,27 @@
+# --- Web API ---
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9      # multipart/form-data uploads
+pydantic>=2.7
+httpx>=0.27                  # Azure Function (Snowflake enrichment) client
+python-dotenv>=1.0.1
+
+# --- Optional: MCP server (app/mcp_server.py) ---
+mcp>=2.2
+
+# --- normalizer-mapper agent ---
+pandas
+openpyxl
+xlrd
+openai                       # LLM column-mapping refinement (MODEL_PROVIDER=openai)
+# anthropic                  # uncomment if MODEL_PROVIDER=anthropic
+
+# --- enrichment-validator agent: AI plausibility layer (Foundry) ---
+azure-ai-projects>=1.0.0b9
+azure-identity>=1.19.0
+
+# --- Azure Blob storage backend (STORAGE_BACKEND=azure_blob) ---
+azure-storage-blob
+
+# --- tests ---
+pytest
